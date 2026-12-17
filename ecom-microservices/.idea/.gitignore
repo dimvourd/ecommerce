@@ -3,7 +3,9 @@
 /workspace.xml
 # Editor-based HTTP Client requests
 /httpRequests/
-logs/
-evaluate-prometheus/.data/
-/logs/
+
+# Application logs
+**/logs/
+
+# Prometheus generated data
 /evaluate-prometheus/.data/
